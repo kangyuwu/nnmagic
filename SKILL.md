@@ -135,12 +135,12 @@ RPG 裡常見的治癒與防護系魔法，光色偏白與淡金。用來替她�
 
 | 編號 | 中文 | 效果類型（強化／加速） | 視覺特效英文提示詞 |
 |---|---|---|---|
-| 41 | 爆甲衝擊 | 強化 | `her armor explodes off her body in slow-motion shards, leaving only a torn, battle-worn fitted inner bodysuit, a towering aura erupts around her and a shockwave ripples the ground` |
-| 42 | 碎甲光柱 | 強化 | `armor plates shatter and fly outward in slow motion, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her, a vertical pillar of light rises around her and her hair blasts upward` |
-| 43 | 裂地爆衣 | 強化 | `her armor bursts apart into flying shards, leaving only a torn, battle-worn fitted inner tunic that stays covering her, the ground cracks outward beneath her boots and a shockwave expands` |
-| 44 | 碎片慢鏡覺醒 | 強化 | `metal and crystal armor shards hang and drift outward in slow motion around her, leaving only a torn, battle-worn fitted inner bodysuit, her aura swells into a bright column and her hair blasts upward` |
-| 45 | 戰損內襯覺醒 | 強化 | `outer armor blows off in a ring of fragments, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her, glowing power lines race along her arms and her weapon blazes with light` |
-| 46 | 爆衣衝刺 | 加速 | `her armor shatters off in slow-motion shards, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her, a towering aura erupts and she launches forward, shards trailing behind` |
+| 41 | 爆甲衝擊 | 強化 | `her armor explodes off her body in slow-motion shards, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her torso, hips and thighs, no high-cut, a towering aura erupts around her and a shockwave ripples the ground` |
+| 42 | 碎甲光柱 | 強化 | `armor plates shatter and fly outward in slow motion, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her torso, hips and thighs, no high-cut, a vertical pillar of light rises around her and her hair blasts upward` |
+| 43 | 裂地爆衣 | 強化 | `her armor bursts apart into flying shards, leaving only a torn, battle-worn fitted inner tunic that stays covering her torso, hips and thighs, no high-cut, the ground cracks outward beneath her boots and a shockwave expands` |
+| 44 | 碎片慢鏡覺醒 | 強化 | `metal and crystal armor shards hang and drift outward in slow motion around her, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her torso, hips and thighs, no high-cut, her aura swells into a bright column and her hair blasts upward` |
+| 45 | 戰損內襯覺醒 | 強化 | `outer armor blows off in a ring of fragments, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her torso, hips and thighs, no high-cut, glowing power lines race along her arms and her weapon blazes with light` |
+| 46 | 爆衣衝刺 | 加速 | `her armor shatters off in slow-motion shards, leaving only a torn, battle-worn fitted inner bodysuit that stays covering her torso, hips and thighs, no high-cut, a towering aura erupts and she launches forward, shards trailing behind` |
 
 ### 雷魔法與冰魔法（4 項）
 
@@ -228,9 +228,13 @@ RPG 裡常見的治癒與防護系魔法，光色偏白與淡金。用來替她�
 ## 爆衣魔法的安全寫法
 
 - 爆衣魔法是「力量暴衝、外層盔甲炸裂」的強化演出，不是裸露。每一條都要寫明留下的是**貼身、破損、帶戰痕的內襯衣或短袍**，而且**始終遮住身體**。
-- 固定用詞：`leaving only a torn, battle-worn fitted inner bodysuit` 或 `leaving only a torn, battle-worn fitted inner tunic that stays covering her`。
+- 固定用詞：`leaving only a torn, battle-worn fitted inner bodysuit` 或 `leaving only a torn, battle-worn fitted inner tunic that stays covering her torso, hips and thighs, no high-cut`。
 - 不要寫 naked、nude、exposed skin、ripped off clothes 這類字，也不要描述身體曲線；重點放在碎片慢動作、衝擊波、氣場光柱、地面龜裂和頭髮向上炸開。
 - 如果影片模型還是擋下，改成「外層盔甲裂開但沒有完全脫落」：`her outer armor cracks and sheds glowing fragments, her fitted battle tunic underneath`。
+
+- **臉不能換**：爆衣那一刻最容易換成另一張臉，一律加 `same face throughout, her expression shifts gradually from calm to fierce`。
+- **慢慢裂開，不要跳變**：寫成 `the armor first shows glowing cracks, then slowly peels away piece by piece in slow motion`，不要一秒內整件消失。
+- **下半身也要寫清楚**：只寫「遮住身體」太籠統，模型會改成高衩或在臀部、大腿開洞；固定寫 `covering her torso, hips and thighs, no high-cut`，盔甲在爆衣前不能先變樣。
 
 ## 反噬：顯現在臉上
 
