@@ -240,32 +240,45 @@ RPG 裡常見的治癒與防護系魔法，光色偏白與淡金。用來替她�
 
 **什麼時候用**：大約每 4 支影片抽 1 支。放在影片中段、她剛用完一個大強化之後（例如爆衣、氣場暴漲、衝刺之後），給臉部一個近景或中景，讓手機上看得到。反噬只是代價，不會讓她倒下或逃跑。
 
-**寫法**：`her face shows magic backlash: [臉部英文提示詞], she grits her teeth but keeps going`
+**寫法**：`her face shows magic backlash: [臉部英文提示詞], she grits her teeth but keeps going, same face throughout`
+
+**反噬的畫法（每一條都適用）**
+
+- **貼在皮膚上的一層，不是換一張臉**：反噬是疊在她原本皮膚上的 decal（貼圖），皮膚底下還是她自己的臉、雀斑和膚色。每條都加 `same face throughout`，五官位置、臉型不變。
+- **側臉要看得到**：照片和近景都是側臉，只看得到一邊臉和一隻眼睛。反噬要放在**鏡頭看得到的那一側**（她面向右，所以是左臉），寫 `on the visible side of her face`；「雙眼」的效果改成「看得到的那隻眼睛」。
+- **前後一致（continuity）**：同一支影片裡，反噬的位置、形狀、顏色和哪一側從頭到尾一樣，像化妝師的連戲紀錄一樣照著上一格延續。加 `the same pattern stays in the same place on the same side of her face`。
+- **慢慢出現、穩定發光**：從淡到清楚慢慢蔓延，發光是 emissive（自己發光）而且穩定，不閃爍：`spreading slowly from faint to clear, steady emissive glow, no flicker`。原本寫 flickering 的地方一律改成 steady。
+- **皮膚底下透光**：皮膚下的光紋要寫出 subsurface（光在皮膚底下散開）的感覺，看起來是從皮膚裡透出來，不是畫在表面的線：`glowing softly from beneath the skin, subsurface glow`。
+- **邊緣要融進皮膚**：斑塊、結霜、石化這類像特效化妝貼片（prosthetic appliance）的東西，邊緣要薄、要跟皮膚接得自然，不要像貼紙：`edges feathered and blended into her skin`。
+- **手機上看得到**：壓縮會吃掉細線和小點，所以紋路要夠粗、對比要夠：`bold, clearly visible lines with strong contrast, readable on a phone screen`。太細的紋路在手機上會消失。
+- **五官保持清楚**：眼睛、鼻樑、嘴唇、下顎線不要被蓋住，這些是認出她的地方：`her eyes, nose bridge, lips and jawline stay clearly visible`。
+- **左右不對稱**：反噬只在一側或一側比較重，看起來比較自然，也不會蓋滿整張臉：`asymmetric, stronger on one side`。
+- **一直看著 Boss**：反噬時她的眼睛仍然看向 Boss，不寫失焦、閉眼或移開視線：`her eyes stay open and fixed on the boss`。
 
 | 編號 | 對應魔法 | 中文 | 臉部英文提示詞 |
 |---|---|---|---|
-| 1 | 火魔法 | 臉頰熔岩裂紋 | `glowing molten cracks spreading slowly across her cheek, faint embers drifting from the cracks` |
-| 2 | 水魔法 | 臉頰水紋發光 | `pale blue water-like lines glowing under the skin of her cheek, droplets beading on her lashes` |
-| 3 | 風魔法 | 眼角泛紅含淚 | `wind-stung reddened eyes with tears welling at the corners, cheeks flushed, jaw clenched` |
-| 4 | 土魔法 | 臉頰灰岩斑塊 | `ash-grey stone patches spreading over her cheek, tiny cracks of amber light in the stone` |
-| 5 | 黑魔法 | 眼角黑紋蔓延 | `black veins creeping slowly from the corner of her eye across her cheek` |
-| 6 | 白魔法 | 光之淚 | `tears of soft white light rolling down her cheeks, her eyes glowing faintly` |
-| 7 | 重力魔法 | 單眼紫光 | `one eye turning glowing violet, a faint purple ring pressing around her temple` |
-| 8 | 太古魔法 | 古老金紋浮現 | `ancient gold glyphs surfacing slowly on her forehead and cheek like old carvings` |
-| 9 | 暗魔法 | 單眼暗紫發光 | `one eye turning glowing dark violet, a shadow spreading under that eye across her cheek` |
-| 10 | 光魔法 | 雙眼過亮流光淚 | `both eyes glowing too brightly, thin tears of golden light running down her face` |
-| 11 | 爆衣魔法 | 太陽穴發光青筋 | `strained glowing veins pulsing at her temples, sweat on her brow, teeth gritted` |
-| 12 | 爆衣魔法 | 臉頰能量裂紋 | `thin glowing cracks spreading from her jaw up her cheek, sweat and a strained grimace` |
-| 13 | 雷魔法 | 臉頰電光細紋 | `branching lines of blue-white light flickering slowly across her cheek` |
-| 14 | 冰魔法 | 睫毛嘴唇結霜 | `frost forming on her eyelashes and lips, her breath turning to cold mist` |
-| 15 | 時間魔法 | 瞳孔鐘紋 | `faint clock rings appearing in her irises, her eyes unfocused for a moment` |
-| 16 | 空間魔法 | 瞳孔化為星空 | `her pupils dilating into a tiny starfield, a faint ripple of warped light across her face` |
-| 17 | 符文魔法 | 臉頰符文灼痕 | `glowing rune burns appearing on her cheek, edges smoldering softly` |
-| 18 | 星辰魔法 | 眼角星塵 | `silver stardust gathering at the corners of her eyes, one eye shimmering like a night sky` |
-| 19 | 血魔法 | 鼻血一縷 | `a thin trickle of blood from her nose, her face pale, lips pressed tight` |
-| 20 | 靈魂魔法 | 單眼藍焰 | `one eye glowing with a soft blue soul-flame, a pale blue tear sliding down` |
-| 21 | 混沌魔法 | 雙眼異色發光 | `her two eyes glowing different colors, one magenta and one cyan, brows drawn tight` |
-| 22 | 毒魔法 | 唇色泛紫 | `her lips turning a faint violet tint, dark circles forming under her eyes` |
+| 1 | 火魔法 | 臉頰熔岩裂紋 | `a craquelure of glowing molten cracks spreading slowly across the visible cheek like kintsugi seams filled with orange light, steady emissive glow, faint embers drifting from the cracks, asymmetric, bold lines readable on a phone screen` |
+| 2 | 水魔法 | 臉頰水紋發光 | `pale blue water-like veins glowing softly from beneath the skin of the visible cheek, subsurface glow, droplets beading on her lashes, steady glow` |
+| 3 | 風魔法 | 眼角泛紅含淚 | `wind-stung erythema around the visible eye, tears welling at the corner, the visible cheek flushed, jaw clenched, her eye open and fixed on the boss` |
+| 4 | 土魔法 | 臉頰灰岩斑塊 | `ash-grey stone patches spreading slowly over the visible cheek like a thin prosthetic appliance, edges feathered and blended into her skin, tiny cracks of steady amber emissive light in the stone` |
+| 5 | 黑魔法 | 眼角黑紋蔓延 | `dark veins showing beneath the skin, creeping slowly from the corner of the visible eye across the cheek, subsurface, asymmetric, steady` |
+| 6 | 白魔法 | 光之淚 | `tears of soft white light rolling down the visible cheek, the visible eye glowing faintly with steady emissive light` |
+| 7 | 重力魔法 | 單眼紫光 | `the visible eye turning glowing violet, a faint purple ring pressing around her temple, steady emissive glow` |
+| 8 | 太古魔法 | 古老金紋浮現 | `ancient gold glyphs surfacing slowly on her forehead and the visible cheek like old carvings, kintsugi-like gold lines, steady glow, her eyes and nose bridge stay clearly visible` |
+| 9 | 暗魔法 | 單眼暗紫發光 | `the visible eye turning glowing dark violet, a shadow spreading under that eye across the cheek, steady, asymmetric` |
+| 10 | 光魔法 | 單眼過亮流光淚 | `the visible eye glowing brightly with steady golden emissive light, thin tears of golden light running down the visible cheek` |
+| 11 | 爆衣魔法 | 太陽穴發光青筋 | `strained veins at the visible temple pulsing slowly with a steady glow, sweat on her brow, teeth gritted` |
+| 12 | 爆衣魔法 | 臉頰能量裂紋 | `a thin glowing craquelure spreading slowly from her jaw up the visible cheek, steady emissive light, sweat and a strained grimace, bold lines readable on a phone screen` |
+| 13 | 雷魔法 | 臉頰電光細紋 | `Lichtenberg figures of blue-white light, fern-like branching lines, spreading slowly across the visible cheek, steady glow, no flicker, bold lines readable on a phone screen` |
+| 14 | 冰魔法 | 睫毛嘴唇結霜 | `frost forming slowly on her eyelashes and lips, edges feathered and blended into her skin, her breath turning to cold mist, her lips still clearly visible` |
+| 15 | 時間魔法 | 瞳孔鐘紋 | `faint clock rings appearing slowly in the iris of the visible eye, her eye open and fixed on the boss` |
+| 16 | 空間魔法 | 瞳孔化為星空 | `the pupil of the visible eye dilating into a tiny starfield, a faint ripple of warped light across the visible side of her face, steady` |
+| 17 | 符文魔法 | 臉頰符文灼痕 | `glowing rune burns appearing slowly on the visible cheek like branded marks, edges smoldering softly with a steady glow, asymmetric` |
+| 18 | 星辰魔法 | 眼角星塵 | `silver stardust gathering at the corner of the visible eye, that eye shimmering like a night sky, steady glow` |
+| 19 | 血魔法 | 鼻血一縷 | `a thin trickle of blood from her nose, clearly visible, her face pale, lips pressed tight` |
+| 20 | 靈魂魔法 | 單眼藍焰 | `the visible eye glowing with a soft blue soul-flame, steady emissive light, a pale blue tear sliding down the visible cheek` |
+| 21 | 混沌魔法 | 單眼雙色光環 | `the iris of the visible eye glowing with a magenta inner ring and a cyan outer ring, steady glow, brows drawn tight` |
+| 22 | 毒魔法 | 唇色泛紫 | `her lips turning a faint violet tint like mild cyanosis, dark circles forming under the visible eye, her lips still clearly visible` |
 
 反噬要跟這支影片抽到的魔法同一類；抽到的類別沒有對應反噬時，用相近的類別（例如水晶、金屬用 17 符文灼痕，自然、煉金用 4 灰岩斑塊）。
 
